@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LCP PRO SOLUTIONS | MODERN WEB FOR BUSINESS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;600;800&family=Noto+Sans+JP:wght@400;700&display=swap');
+        
+        :root {
+            --pro-blue: #0047AB; /* コバルトブルー */
+            --pro-light: #f8fafc; /* スノーホワイト */
+            --pro-dark: #0f172a; /* ダークネイビー */
+            --pro-text: #334155; /* 深いグレー */
+        }
+
+        body {
+            background-color: var(--pro-light);
+            color: var(--pro-text);
+            font-family: 'Plus Jakarta Sans', 'Noto Sans JP', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        .gradient-bg {
+            background: radial-gradient(circle at top right, rgba(0, 71, 171, 0.05), transparent 40%),
+                        radial-gradient(circle at bottom left, rgba(0, 71, 171, 0.03), transparent 40%);
+        }
+
+        .btn-pro {
+            background-color: var(--pro-blue);
+            color: #fff;
+            padding: 18px 40px;
+            font-weight: 700;
+            border-radius: 50px; /* 丸みのあるボタンで親しみやすさ */
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 10px 20px rgba(0, 71, 171, 0.1);
+        }
+
+        .btn-pro:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px rgba(0, 71, 171, 0.2);
+            filter: brightness(1.1);
+        }
+
+        .card-pro {
+            background: #fff;
+            border: 1px solid rgba(0,0,0,0.05);
+            padding: 40px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .card-pro:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+        }
+
+        .accent-blue { color: var(--pro-blue); }
+
+        h1, h2, h3 { color: var(--pro-dark); letter-spacing: -0.01em; }
+
+        .feature-icon {
+            width: 48px; height: 48px;
+            background: rgba(0, 71, 171, 0.1);
+            color: var(--pro-blue);
+            display: flex; align-items: center; justify-content: center;
+            border-radius: 12px;
+            margin-bottom: 24px;
+            font-weight: 900;
+            font-size: 1.2rem;
+        }
+
+        /* アニメーション */
+        .fade-in { animation: fadeIn 0.8s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="gradient-bg">
+
+    <!-- NAVIGATION -->
+    <nav class="p-8 max-w-7xl mx-auto flex justify-between items-center">
+        <div class="text-xl font-black tracking-tighter uppercase text-pro-dark">LCP <span class="accent-blue">PRO</span></div>
+        <div class="text-xs font-bold text-gray-400 tracking-widest uppercase">Verified by LINUX-RESEARCH-GROUP</div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="py-20 md:py-32 px-6 fade-in">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-5xl md:text-8xl font-extrabold mb-10 leading-[1.1]">
+                Webサイトを、<br>
+                もっと<span class="accent-blue">「軽く、速く、美しく」。</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-500 mb-12 max-w-2xl mx-auto font-light">
+                サーバー維持費0円、メンテナンス不要、鉄壁のセキュリティ。<br>
+                GitHub Pagesが、あなたのビジネスを次世代へ導きます。
+            </p>
+            <a href="https://linux-research-group.github.io/lcp-web-construction/order.html" class="btn-pro text-lg">
+                無料で相談を開始する
+            </a>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="py-20 px-6 bg-white/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <div class="card-pro">
+                    <div class="feature-icon">¥0</div>
+                    <h3 class="text-2xl font-bold mb-4">月額コスト 0円</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        高性能なGitHubのインフラを活用するため、サーバーレンタル費用は一切かかりません。固定費を削減し、価値に投資しましょう。
+                    </p>
+                </div>
+
+                <div class="card-pro">
+                    <div class="feature-icon">S</div>
+                    <h3 class="text-2xl font-bold mb-4">世界最高峰の速度</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        静的サイト（Static）の強みを最大限に活かした爆速表示。読み込みの遅さによる離脱を防ぎ、ユーザー体験を劇的に向上させます。
+                    </p>
+                </div>
+
+                <div class="card-pro">
+                    <div class="feature-icon">!</div>
+                    <h3 class="text-2xl font-bold mb-4">ノー・メンテナンス</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        WordPressのような定期的なアップデートやセキュリティパッチは不要。ハッキングの標的にならない「不滅」の構成を提供します。
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- H-CORE SECTION -->
+    <section class="py-32 px-6">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-20">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl font-black mb-8 italic uppercase leading-tight">Optimized by <span class="accent-blue">H-CORE™</span> Engine</h2>
+                <p class="text-gray-600 mb-10 leading-relaxed font-light">
+                    私たちのソリューションは、独自の最適化エンジン「H-CORE」を基盤としています。<br><br>
+                    複雑なプログラムを最小限の「数字（Hコード）」で再構成することで、驚異的な軽量化とAI管理を実現。単なるサイト構築ではなく、知的資産の「超圧縮管理」を提供します。
+                </p>
+                <div class="flex items-center space-x-4 opacity-50">
+                    <div class="h-[1px] w-12 bg-gray-400"></div>
+                    <div class="text-[10px] uppercase font-bold tracking-[0.2em]">Efficiency & Resonance</div>
+                </div>
+            </div>
+            <div class="md:w-1/2 p-12 bg-white rounded-[40px] shadow-2xl border border-gray-100 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/5 rounded-full -mr-10 -mt-10"></div>
+                <div class="text-6xl font-black accent-blue mb-4">99.9</div>
+                <div class="text-xs uppercase font-bold text-gray-400 tracking-widest mb-10 italic">Performance Sync Rate</div>
+                <p class="text-sm text-gray-400 font-mono italic">
+                    >> Loading logic...<br>
+                    >> Initializing H-CORE v1.0<br>
+                    >> Zero-Server Architecture: OK<br>
+                    >> Status: OPTIMIZED
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-40 px-6 text-center">
+        <div class="max-w-3xl mx-auto p-16 bg-pro-dark rounded-[50px] text-white shadow-[0_40px_100px_rgba(15,23,42,0.3)]">
+            <h2 class="text-3xl md:text-5xl font-black mb-10">次世代のWebへ、<br>今すぐ切り替えましょう。</h2>
+            <a href="https://linux-research-group.github.io/lcp-web-construction/order.html" class="btn-pro !bg-white !text-pro-dark hover:!scale-105">
+                お見積もり・ご相談（無料）
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 px-6 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center opacity-40 text-[10px] font-bold uppercase tracking-widest">
+            <div>&copy; 2026 LCP PRO SOLUTIONS / DR. HIROSHI LAB</div>
+            <div class="mt-4 md:mt-0">Built on GitHub Infrastructure</div>
+        </div>
+    </footer>
+
+</body>
+</html>
